@@ -1,0 +1,1 @@
+Welcome to the Global-Industries wiki!    you are very much welcome `hi`.  This whole thing is made by developer `Mudassir Jawed `
